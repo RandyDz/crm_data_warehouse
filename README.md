@@ -1,4 +1,5 @@
-# crm_data_warehouse
+# Directory
+```
 crm_data_warehouse/
 │
 ├── config/
@@ -45,3 +46,4 @@ crm_data_warehouse/
 ├── .gitignore
 ├── requirements.txt
 └── main.py
+```
