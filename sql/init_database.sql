@@ -1,0 +1,7 @@
+CREATE DATABASE crm_warehouse;
+
+CREATE SCHEMA bronze;
+CREATE SCHEMA silver;
+CREATE SCHEMA gold;
+
+CREATE SCHEMA matching;
